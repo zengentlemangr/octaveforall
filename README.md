@@ -1,0 +1,1 @@
+this is folder vsc in my home folder where all my projects reside!!!
