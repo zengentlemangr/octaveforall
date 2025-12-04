@@ -3,7 +3,6 @@
 .pnpm-store/
 
 # Build outputs
-dist/
 build/
 *.dist
 
@@ -105,3 +104,5 @@ temp/
 *.db
 *.sqlite
 *.sqlite3
+.vercel
+.env*.local
